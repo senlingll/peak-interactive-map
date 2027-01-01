@@ -40,4 +40,3 @@ This is an independent fan project. It is not affiliated with or endorsed by the
 ## Contributions
 
 Issues and pull requests are welcome for viewer bugs, schema improvements, route validation, and item data corrections. Include the source and version when reporting a data change.
-
