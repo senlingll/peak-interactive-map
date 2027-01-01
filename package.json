@@ -1,0 +1,13 @@
+{
+  "name": "peak-interactive-map",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "esbuild": "0.25.12",
+    "three": "0.180.0"
+  }
+}

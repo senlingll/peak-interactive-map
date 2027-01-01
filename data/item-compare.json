@@ -1,0 +1,580 @@
+{
+  "schemaVersion": 1,
+  "sourceDate": "2026-11-22",
+  "attribution": "PEAK Game Wiki整理与展示，使用者应保留本站来源链接。",
+  "items": [
+    {
+      "id": "airline-food",
+      "name": "Airline Food",
+      "source": "Airline_Food",
+      "weight": 5,
+      "food": {
+        "hunger": 40,
+        "cookedHunger": 80,
+        "stamina": 40,
+        "cookedStamina": 60
+      }
+    },
+    {
+      "id": "granola-bar",
+      "name": "Granola Bar",
+      "source": "Granola_Bar",
+      "weight": 2.5,
+      "food": {
+        "hunger": 15,
+        "cookedHunger": 30,
+        "stamina": 20,
+        "cookedStamina": 30
+      }
+    },
+    {
+      "id": "trail-mix",
+      "name": "Trail Mix",
+      "source": "Trail_Mix",
+      "weight": 2.5,
+      "food": {
+        "hunger": 10,
+        "cookedHunger": 20,
+        "stamina": 10,
+        "cookedStamina": 15
+      }
+    },
+    {
+      "id": "half-coconut",
+      "name": "Half-Coconut",
+      "source": "Half-Coconut",
+      "weight": 5,
+      "food": {
+        "hunger": 10,
+        "cookedHunger": 20,
+        "stamina": 0,
+        "cookedStamina": 10
+      },
+      "note": "coconut"
+    },
+    {
+      "id": "medicinal-root",
+      "name": "Medicinal Root",
+      "source": "Medicinal_Root",
+      "weight": 2.5,
+      "food": {
+        "hunger": 5,
+        "cookedHunger": 10,
+        "stamina": 0,
+        "cookedStamina": 10
+      },
+      "poison": 25,
+      "heatedPoison": 45,
+      "injury": 10
+    },
+    {
+      "id": "antidote",
+      "name": "Antidote",
+      "source": "Antidote",
+      "weight": 2.5,
+      "poison": 35,
+      "note": "antidote",
+      "heating": "cloud"
+    },
+    {
+      "id": "bandages",
+      "name": "Bandages",
+      "source": "Bandages",
+      "weight": 2.5,
+      "injury": 30,
+      "note": "bandages",
+      "heating": "unchanged"
+    },
+    {
+      "id": "first-aid-kit",
+      "name": "First Aid Kit",
+      "source": "First_Aid_Kit",
+      "weight": 5,
+      "poison": "all",
+      "injury": "all",
+      "note": "firstAid",
+      "heating": "unchanged"
+    },
+    {
+      "id": "remedy-fungus",
+      "name": "Remedy Fungus",
+      "source": "Remedy_Fungus",
+      "weight": 2.5,
+      "poison": 35,
+      "injury": 52.5,
+      "conditional": [
+        "poison",
+        "injury"
+      ],
+      "note": "fungus"
+    },
+    {
+      "id": "bugle",
+      "name": "Bugle Shroom",
+      "source": "Bugle_Shroom",
+      "weight": 2.5,
+      "food": {
+        "hunger": 15,
+        "cookedHunger": 30,
+        "stamina": 0,
+        "cookedStamina": 10
+      },
+      "variant": "normal",
+      "note": "bugle"
+    },
+    {
+      "id": "bugle-poisonous",
+      "name": "Bugle Shroom",
+      "source": "Bugle_Shroom",
+      "weight": 2.5,
+      "food": {
+        "hunger": 15,
+        "cookedHunger": 30,
+        "stamina": 0,
+        "cookedStamina": 10
+      },
+      "variant": "poisonous",
+      "poison": -20,
+      "note": "bugle"
+    },
+    {
+      "id": "bugle-unknown",
+      "name": "Bugle Shroom",
+      "source": "Bugle_Shroom",
+      "weight": 2.5,
+      "food": {
+        "hunger": 15,
+        "cookedHunger": 30,
+        "stamina": 0,
+        "cookedStamina": 10
+      },
+      "variant": "unknown",
+      "poison": null,
+      "note": "bugle"
+    },
+    {
+      "id": "button",
+      "name": "Button Shroom",
+      "source": "Button_Shroom",
+      "weight": 2.5,
+      "food": {
+        "hunger": 10,
+        "cookedHunger": 20,
+        "stamina": 0,
+        "cookedStamina": 10
+      },
+      "variant": "normal",
+      "note": "button"
+    },
+    {
+      "id": "button-poisonous",
+      "name": "Button Shroom",
+      "source": "Button_Shroom",
+      "weight": 2.5,
+      "food": {
+        "hunger": 10,
+        "cookedHunger": 20,
+        "stamina": 0,
+        "cookedStamina": 10
+      },
+      "variant": "poisonous",
+      "poison": -30,
+      "note": "button"
+    },
+    {
+      "id": "button-unknown",
+      "name": "Button Shroom",
+      "source": "Button_Shroom",
+      "weight": 2.5,
+      "food": {
+        "hunger": 10,
+        "cookedHunger": 20,
+        "stamina": 0,
+        "cookedStamina": 10
+      },
+      "variant": "unknown",
+      "poison": null,
+      "note": "button"
+    },
+    {
+      "id": "frog-legs",
+      "name": "Frog Legs",
+      "source": "Frog_Legs",
+      "weight": 2.5,
+      "food": {
+        "hunger": 50,
+        "cookedHunger": 50,
+        "stamina": 0,
+        "cookedStamina": 0
+      }
+    },
+    {
+      "id": "hot-dog",
+      "name": "Hot Dog",
+      "source": "Hot_Dog",
+      "weight": 2.5,
+      "food": {
+        "hunger": 30,
+        "cookedHunger": 60,
+        "stamina": 20,
+        "cookedStamina": 30
+      }
+    },
+    {
+      "id": "honeycomb",
+      "name": "Honeycomb",
+      "source": "Honeycomb",
+      "weight": 2.5,
+      "food": {
+        "hunger": 10,
+        "cookedHunger": 20,
+        "stamina": 50,
+        "cookedStamina": 75
+      }
+    },
+    {
+      "id": "purple-kingberry",
+      "name": "Purple Kingberry",
+      "source": "Purple_Kingberry",
+      "weight": 5,
+      "food": {
+        "hunger": 30,
+        "cookedHunger": 60,
+        "stamina": 35,
+        "cookedStamina": 50
+      }
+    },
+    {
+      "id": "blue-berrynana",
+      "name": "Blue Berrynana",
+      "source": "Blue_Berrynana",
+      "weight": 2.5,
+      "food": {
+        "hunger": 30,
+        "cookedHunger": 60,
+        "stamina": 0,
+        "cookedStamina": 10
+      }
+    },
+    {
+      "id": "brown-berrynana",
+      "name": "Brown Berrynana",
+      "source": "Brown_Berrynana",
+      "weight": 2.5,
+      "food": {
+        "hunger": 15,
+        "cookedHunger": 30,
+        "stamina": 10,
+        "cookedStamina": 15
+      }
+    },
+    {
+      "id": "yellow-berrynana",
+      "name": "Yellow Berrynana",
+      "source": "Yellow_Berrynana",
+      "weight": 2.5,
+      "food": {
+        "hunger": 15,
+        "cookedHunger": 30,
+        "stamina": 0,
+        "cookedStamina": 10
+      }
+    },
+    {
+      "id": "pink-berrynana",
+      "name": "Pink Berrynana",
+      "source": "Pink_Berrynana",
+      "weight": 2.5,
+      "food": {
+        "hunger": 15,
+        "cookedHunger": 30,
+        "stamina": 0,
+        "cookedStamina": 10
+      },
+      "poison": -15,
+      "heatedPoison": 0
+    },
+    {
+      "id": "black-clusterberry",
+      "name": "Black Clusterberry",
+      "source": "Black_Clusterberry",
+      "weight": 2.5,
+      "food": {
+        "hunger": 20,
+        "cookedHunger": 40,
+        "stamina": 0,
+        "cookedStamina": 10
+      }
+    },
+    {
+      "id": "red-clusterberry",
+      "name": "Red Clusterberry",
+      "source": "Red_Clusterberry",
+      "weight": 2.5,
+      "food": {
+        "hunger": 10,
+        "cookedHunger": 20,
+        "stamina": 0,
+        "cookedStamina": 10
+      },
+      "injury": 20
+    },
+    {
+      "id": "yellow-clusterberry",
+      "name": "Yellow Clusterberry",
+      "source": "Yellow_Clusterberry",
+      "weight": 2.5,
+      "food": {
+        "hunger": 10,
+        "cookedHunger": 20,
+        "stamina": 10,
+        "cookedStamina": 15
+      }
+    },
+    {
+      "id": "green-kingberry",
+      "name": "Green Kingberry",
+      "source": "Green_Kingberry",
+      "weight": 5,
+      "food": {
+        "hunger": 30,
+        "cookedHunger": 60,
+        "stamina": 0,
+        "cookedStamina": 10
+      },
+      "poison": -5,
+      "heatedPoison": 0
+    },
+    {
+      "id": "yellow-kingberry",
+      "name": "Yellow Kingberry",
+      "source": "Yellow_Kingberry",
+      "weight": 5,
+      "food": {
+        "hunger": 30,
+        "cookedHunger": 60,
+        "stamina": 0,
+        "cookedStamina": 10
+      },
+      "poison": -25,
+      "heatedPoison": 0
+    },
+    {
+      "id": "green-crispberry",
+      "name": "Green Crispberry",
+      "source": "Green_Crispberry",
+      "weight": 2.5,
+      "food": {
+        "hunger": 5,
+        "cookedHunger": 10,
+        "stamina": 0,
+        "cookedStamina": 10
+      },
+      "poison": -10,
+      "heatedPoison": 0
+    },
+    {
+      "id": "red-crispberry",
+      "name": "Red Crispberry",
+      "source": "Red_Crispberry",
+      "weight": 2.5,
+      "food": {
+        "hunger": 5,
+        "cookedHunger": 10,
+        "stamina": 0,
+        "cookedStamina": 10
+      }
+    },
+    {
+      "id": "yellow-crispberry",
+      "name": "Yellow Crispberry",
+      "source": "Yellow_Crispberry",
+      "weight": 2.5,
+      "food": {
+        "hunger": 5,
+        "cookedHunger": 10,
+        "stamina": 10,
+        "cookedStamina": 15
+      }
+    },
+    {
+      "id": "gold-prickleberry",
+      "name": "Gold Prickleberry",
+      "source": "Gold_Prickleberry",
+      "weight": 2.5,
+      "food": {
+        "hunger": 15,
+        "cookedHunger": 30,
+        "stamina": 0,
+        "cookedStamina": 10
+      },
+      "injury": 10
+    },
+    {
+      "id": "red-prickleberry",
+      "name": "Red Prickleberry",
+      "source": "Red_Prickleberry",
+      "weight": 2.5,
+      "food": {
+        "hunger": 15,
+        "cookedHunger": 30,
+        "stamina": 0,
+        "cookedStamina": 10
+      }
+    },
+    {
+      "id": "orange-winterberry",
+      "name": "Orange Winterberry",
+      "source": "Orange_Winterberry",
+      "weight": 2.5,
+      "food": {
+        "hunger": 15,
+        "cookedHunger": 30,
+        "stamina": 0,
+        "cookedStamina": 10
+      }
+    },
+    {
+      "id": "marshmallow",
+      "name": "Marshmallow",
+      "source": "Marshmallow",
+      "weight": 2.5,
+      "food": {
+        "hunger": 15,
+        "cookedHunger": 30,
+        "stamina": 0,
+        "cookedStamina": 10
+      }
+    },
+    {
+      "id": "egg",
+      "name": "Egg",
+      "source": "Egg",
+      "weight": 5,
+      "food": {
+        "hunger": 15,
+        "cookedHunger": 30,
+        "stamina": 0,
+        "cookedStamina": 10
+      }
+    },
+    {
+      "id": "scout-cookies",
+      "name": "Scout Cookies",
+      "source": "Scout_Cookies",
+      "weight": 5,
+      "food": {
+        "hunger": 10,
+        "cookedHunger": 20,
+        "stamina": 10,
+        "cookedStamina": 15
+      }
+    },
+    {
+      "id": "fortified-milk",
+      "name": "Fortified Milk",
+      "source": "Fortified_Milk",
+      "weight": 2.5,
+      "food": {
+        "hunger": 10,
+        "cookedHunger": 20,
+        "stamina": 0,
+        "cookedStamina": 10
+      }
+    },
+    {
+      "id": "big-lollipop",
+      "name": "Big Lollipop",
+      "source": "Big_Lollipop",
+      "weight": 2.5,
+      "food": {
+        "hunger": 5,
+        "cookedHunger": 10,
+        "stamina": 0,
+        "cookedStamina": 10
+      }
+    },
+    {
+      "id": "napberry",
+      "name": "Napberry",
+      "source": "Napberry",
+      "weight": 2.5,
+      "food": {
+        "hunger": 100,
+        "cookedHunger": 100,
+        "stamina": 0,
+        "cookedStamina": 0
+      }
+    },
+    {
+      "id": "chubby-shroom",
+      "name": "Chubby Shroom",
+      "source": "Chubby_Shroom",
+      "weight": 2.5,
+      "food": {
+        "hunger": 10,
+        "cookedHunger": 20,
+        "stamina": 0,
+        "cookedStamina": 10
+      }
+    },
+    {
+      "id": "cluster-shroom",
+      "name": "Cluster Shroom",
+      "source": "Cluster_Shroom",
+      "weight": 2.5,
+      "food": {
+        "hunger": 5,
+        "cookedHunger": 10,
+        "stamina": 0,
+        "cookedStamina": 10
+      }
+    },
+    {
+      "id": "cluster-shroom-poisonous",
+      "name": "Cluster Shroom (Poisonous)",
+      "source": "Cluster_Shroom",
+      "weight": 2.5,
+      "food": {
+        "hunger": 5,
+        "cookedHunger": 10,
+        "stamina": 0,
+        "cookedStamina": 10
+      },
+      "poison": -40
+    },
+    {
+      "id": "tick",
+      "name": "Tick",
+      "source": "Tick",
+      "weight": 2.5,
+      "food": {
+        "hunger": 20,
+        "cookedHunger": 40,
+        "stamina": 0,
+        "cookedStamina": 10
+      }
+    },
+    {
+      "id": "the-early-worm",
+      "name": "The Early Worm",
+      "source": "The_Early_Worm",
+      "weight": 0,
+      "food": {
+        "hunger": 5,
+        "cookedHunger": 5,
+        "stamina": 0,
+        "cookedStamina": 0
+      }
+    },
+    {
+      "id": "cure-all",
+      "name": "Cure-All",
+      "source": "Cure-All",
+      "weight": 5,
+      "poison": "all",
+      "injury": "all",
+      "heating": "unchanged"
+    }
+  ]
+}

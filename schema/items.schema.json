@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PEAK item catalog",
+  "type": "object",
+  "required": ["schemaVersion", "items"],
+  "properties": {
+    "schemaVersion": { "type": "integer" },
+    "source": { "type": "object" },
+    "items": { "type": "array", "items": { "type": "object" } }
+  }
+}

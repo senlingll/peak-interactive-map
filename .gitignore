@@ -1,0 +1,6 @@
+# Local-only files
+node_modules/
+dist/
+.env
+.env.*
+*.log

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PEAK level index",
+  "type": "object",
+  "required": ["version", "levels"],
+  "properties": {
+    "version": { "type": ["string", "number"] },
+    "levels": { "type": "array", "items": { "type": "object" } }
+  }
+}
