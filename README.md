@@ -4,14 +4,20 @@ This repository contains the reusable map viewer modules, route data, item catal
 
 ## Live pages
 
+The primary links target the English pages for international search and developer discovery.
+
 - [Today's PEAK map rotation](https://peak-game.wiki/map-rotation#today-map)
-- [中文今日地图](https://peak-game.wiki/zh/map-rotation/#today-map)
 - [Interactive 3D map](https://peak-game.wiki/interactive-map/)
-- [中文道具数据库](https://peak-game.wiki/zh/items/)
-- [中文道具对比](https://peak-game.wiki/zh/item-compare/)
 - [PEAK item database](https://peak-game.wiki/items/)
 - [Food and item comparison](https://peak-game.wiki/item-compare/)
 
+### Localized pages
+
+- [中文今日地图](https://peak-game.wiki/zh/map-rotation/#today-map) · [中文道具数据库](https://peak-game.wiki/zh/items/)
+- [Mapa diario en español](https://peak-game.wiki/es/map-rotation/#today-map) · [Base de objetos](https://peak-game.wiki/es/items/)
+- [日本語の今日のマップ](https://peak-game.wiki/ja/map-rotation/#today-map) · [アイテムデータベース](https://peak-game.wiki/ja/items/)
+- [한국어 오늘의 지도](https://peak-game.wiki/ko/map-rotation/#today-map) · [아이템 데이터베이스](https://peak-game.wiki/ko/items/)
+- [Deutsche Tageskarte](https://peak-game.wiki/de/map-rotation/#today-map) · [Item-Datenbank](https://peak-game.wiki/de/items/)
 ## Repository scope
 
 The public source focuses on the map viewer, route and item data formats, route validation, item comparison logic, and examples. Production 3D models, textures, and the complete game icon pack remain outside this repository. The live site serves those resources from its own asset host.
