@@ -5,15 +5,12 @@ This repository contains the reusable map viewer modules, route data, item catal
 ## Live pages
 
 - [Today's PEAK map rotation](https://peak-game.wiki/map-rotation#today-map)
-- [Interactive 3D map](https://peak-game.wiki/interactive-map/)
-- [PEAK item database](https://peak-game.wiki/items/)
-- [Food and item comparison](https://peak-game.wiki/item-compare/)
-
-### Chinese pages
-
 - [中文今日地图](https://peak-game.wiki/zh/map-rotation/#today-map)
+- [Interactive 3D map](https://peak-game.wiki/interactive-map/)
 - [中文道具数据库](https://peak-game.wiki/zh/items/)
 - [中文道具对比](https://peak-game.wiki/zh/item-compare/)
+- [PEAK item database](https://peak-game.wiki/items/)
+- [Food and item comparison](https://peak-game.wiki/item-compare/)
 
 ## Repository scope
 
@@ -43,3 +40,4 @@ This is an independent fan project. It is not affiliated with or endorsed by the
 ## Contributions
 
 Issues and pull requests are welcome for viewer bugs, schema improvements, route validation, and item data corrections. Include the source and version when reporting a data change.
+
